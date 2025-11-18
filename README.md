@@ -91,3 +91,4 @@ NOM/
 ---
 
 ## Licence
+GPL - v3
