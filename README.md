@@ -1,6 +1,6 @@
 # NOM: Neural Operator Mixing
 
-This code allows you to train and test a neural network using the NOM method.
+This code allows you to train and test a neural network using the NOM method. Project carried out as part of an internship supervised by Nicolas Boullé and co-supervised by Samuel Otto at Imperial College.
 
 ---
 
